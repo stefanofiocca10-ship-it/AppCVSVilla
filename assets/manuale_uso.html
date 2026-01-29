@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Manuale d'uso - CVS VIAGGI</title>
+<style>
+body { font-family: 'Segoe UI', sans-serif; font-size: 11pt; line-height: 1.5; color: #1C1C1E; margin: 16px; max-width: 720px; }
+h1 { color: #1C1C1E; font-size: 18pt; border-bottom: 2px solid #87CEEB; padding-bottom: 6px; margin-top: 24px; }
+h2 { color: #3A3A3C; font-size: 14pt; margin-top: 20px; }
+h3 { color: #8E8E93; font-size: 12pt; margin-top: 14px; }
+p { margin: 8px 0; }
+ul, ol { margin: 8px 0; padding-left: 24px; }
+li { margin: 4px 0; }
+strong { color: #1C1C1E; }
+.note { background: #F2F2F7; border-left: 4px solid #87CEEB; padding: 10px 12px; margin: 12px 0; }
+.warn { background: #FFF3F3; border-left: 4px solid #FF3B30; padding: 10px 12px; margin: 12px 0; }
+kbd { background: #E5E5EA; padding: 2px 6px; border-radius: 4px; font-family: inherit; }
+</style>
+</head>
+<body>
+
+<h1>Manuale d'uso – CVS VIAGGI</h1>
+<p>Applicazione per la <strong>registrazione dei viaggi</strong> dei mezzi del CVS di Villadossola. I dati restano sul tuo computer (o sulla chiavetta dove si trova l’applicazione) nella cartella dell’app.</p>
+
+<h2>1. Avvio dell’applicazione</h2>
+<p>Avvia <strong>CVS VIAGGI</strong> come di consueto. All’avvio l’app:</p>
+<ul>
+<li>crea automaticamente le cartelle necessarie (<code>data/</code>, <code>backups/</code>, <code>assets/</code>) se non esistono;</li>
+<li>carica il database e mostra la finestra principale.</li>
+</ul>
+<p>È disponibile un mezzo predefinito: <strong>SV 26 - FZ 103 RC</strong>. Puoi aggiungerne altri da qui.</p>
+
+<h2>2. Schermata principale</h2>
+<ul>
+<li><strong>In alto (header):</strong> logo, titolo, menu <strong>Mezzo</strong>, pulsanti <strong>Nuovo Mezzo</strong>, <strong>Ripristino</strong>, <strong>Export Excel</strong> e <strong>Manuale</strong>.</li>
+<li><strong>Card “Nuovo viaggio / Modifica”:</strong> form per inserire o modificare un viaggio (data, registrazione, orari, KM, ecc.). Pulsanti sempre visibili: <strong>Salva (Nuovo)</strong> e <strong>Pulisci</strong>. I pulsanti <strong>Salva (Modifica)</strong> e <strong>Elimina</strong> compaiono <strong>solo quando selezioni una riga</strong> nella tabella, così è chiaro quando stai modificando un viaggio esistente.</li>
+<li><strong>Tabella:</strong> elenco dei viaggi del mezzo selezionato. Clic con il tasto sinistro su una riga carica i dati nel form e mostra i pulsanti “Salva (Modifica)” e “Elimina”. Con il <strong>tasto destro</strong> su una riga si apre il menu contestuale (voce “Segna come registrato” o “Segna come non registrato” a seconda dello stato, così puoi correggere se premuto per sbaglio; le righe registrate hanno sfondo azzurro pastello). Senza riga selezionata restano visibili solo “Salva (Nuovo)” e “Pulisci”.</li>
+<li><strong>In basso:</strong> numero di record e dicitura “CVS Villadossola”.</li>
+</ul>
+
+<h2>3. Gestione mezzi</h2>
+<h3>Selezionare il mezzo</h3>
+<p>Nel menu a tendina <strong>Mezzo</strong> scegli il mezzo di cui vuoi vedere e gestire i viaggi. I dati in tabella e nel form si riferiscono <strong>solo</strong> al mezzo selezionato. L’app ricorda l’ultimo mezzo scelto e lo ripristina al prossimo avvio.</p>
+
+<h3>Aggiungere un nuovo mezzo</h3>
+<p>Clicca <strong>Nuovo Mezzo</strong>. Inserisci <strong>Sigla</strong> e <strong>Targa</strong>, poi <strong>Crea</strong>. Il nuovo mezzo compare nel menu Mezzo e puoi usarlo subito.</p>
+
+<h2>4. Inserire un nuovo viaggio</h2>
+<ol>
+<li>Seleziona il <strong>Mezzo</strong> dal menu.</li>
+<li>Assicurati che <strong>nessuna riga</strong> nella tabella sia selezionata (oppure clicca <strong>Pulisci</strong> per svuotare il form).</li>
+<li>Compila i campi: <strong>Data</strong> (puoi usare “Oggi”), <strong>KM in uscita</strong>, <strong>KM in entrata</strong> e gli altri se servono.</li>
+<li>Usa eventualmente <strong>Recupera KM</strong> per portare “KM in uscita” all’ultimo “KM in entrata” registrato per quel mezzo.</li>
+<li>Clicca <strong>Salva (Nuovo)</strong>.</li>
+</ol>
+<p><strong>KM servizio</strong> viene calcolato automaticamente (KM in entrata − KM in uscita) e non va inserito a mano.</p>
+
+<h2>5. Modificare un viaggio</h2>
+<ol>
+<li>Seleziona il <strong>Mezzo</strong> dal menu.</li>
+<li>Nella tabella <strong>clicca sulla riga</strong> del viaggio da modificare: i dati si caricano nel form e compaiono i pulsanti <strong>Salva (Modifica)</strong> e <strong>Elimina</strong>.</li>
+<li>Modifica i campi che ti servono.</li>
+<li>Clicca <strong>Salva (Modifica)</strong>.</li>
+</ol>
+<p class="note"><strong>Riassunto:</strong> <strong>Salva (Nuovo)</strong> = aggiunge un nuovo viaggio (visibile quando nessuna riga è selezionata). <strong>Salva (Modifica)</strong> e <strong>Elimina</strong> compaiono solo quando hai selezionato una riga nella tabella e servono per aggiornare o cancellare quel viaggio.</p>
+
+<h2>6. Eliminare un viaggio</h2>
+<p>Seleziona la riga del viaggio nella tabella: i dati compaiono nel form e compare il pulsante <strong>Elimina</strong>. Clicca <strong>Elimina</strong> per cancellare quel viaggio. L’operazione è definitiva; i backup in chiusura possono comunque permettere un recupero indiretto tramite ripristino.</p>
+
+<h2>7. Validazione e campi obbligatori</h2>
+<p>Prima di salvare (nuovo o modifica) l’app controlla:</p>
+<ul>
+<li><strong>Campi obbligatori:</strong> Data, KM in uscita, KM in entrata e un mezzo selezionato (targa). Se mancano, il salvataggio viene bloccato e i campi errati vengono evidenziati con un <strong>bordo rosso</strong>.</li>
+<li><strong>KM:</strong> “KM in entrata” non può essere minore di “KM in uscita”. In caso contrario compare un messaggio e il salvataggio non va a buon fine.</li>
+<li><strong>Orari:</strong> se inserisci sia “Ora inizio servizio” sia “Ora fine servizio” (diversi da 00:00), l’ora di fine deve essere successiva all’ora di inizio.</li>
+</ul>
+
+<h2>8. Pulsante “Recupera KM”</h2>
+<p>Accanto a <strong>KM in uscita</strong> c’è il pulsante <strong>Recupera KM</strong>. Cliccandolo, il campo “KM in uscita” viene compilato con l’<strong>ultimo “KM in entrata”</strong> registrato <strong>per il mezzo attualmente selezionato</strong>. Utile per inserire velocemente il chilometraggio di partenza quando coincide con l’ultimo chilometraggio di arrivo dello stesso mezzo.</p>
+
+<h2>9. Stato “Registrato nel gestionale”</h2>
+<p>Puoi tracciare quali viaggi sono già stati inseriti nel gestionale esterno. Clicca con il <strong>tasto destro</strong> su una riga della tabella: compare il menu contestuale con la voce <strong>“Segna come registrato”</strong> (se il viaggio non è ancora segnato) oppure <strong>“Segna come non registrato”</strong> (se è già registrato). Seleziona la voce per invertire lo stato; così puoi anche correggere se hai premuto per sbaglio. Lo stato viene salvato nel database e resta anche dopo il riavvio dell’app o il cambio mezzo.</p>
+<p>Le righe dei viaggi segnati come <strong>registrati</strong> hanno lo <strong>sfondo azzurro pastello</strong>, così puoi distinguerli a colpo d’occhio.</p>
+
+<h2>10. Export in Excel</h2>
+<p>Clicca <strong>Export Excel</strong>. Verrà creato un file Excel con tutti i viaggi del mezzo selezionato. Il nome del file è del tipo <strong>Viaggi_[Mezzo]_[Data].xlsx</strong>. Il file include:</p>
+<ul>
+<li>tutte le colonne dei viaggi e, come ultima colonna, <strong>“Viaggio registrato”</strong>: contiene <strong>“SÌ”</strong> se il viaggio è stato segnato come registrato nel gestionale, altrimenti la cella è vuota;</li>
+<li>colonne <strong>auto-dimensionate</strong> (larghezza minima garantita) in modo che i testi (es. Equipaggio, Trasportato da/a) siano visibili senza dover allargare manualmente.</li>
+</ul>
+<p>Ti verrà indicato il percorso del file salvato.</p>
+
+<h2>11. Chiusura e backup</h2>
+<p>Quando chiudi l’applicazione (X o Esci):</p>
+<ol>
+<li>Compare la domanda: <strong>“Stefano, vuoi confermare la chiusura dell’applicazione?”</strong> con pulsanti <strong>Sì</strong> e <strong>No</strong>.</li>
+<li>Se clicchi <strong>No</strong>, l’app resta aperta.</li>
+<li>Se clicchi <strong>Sì</strong>, l’app crea un <strong>backup completo</strong> del database nella cartella <strong>backups/</strong> (nella stessa cartella dove si trova l’applicazione) e poi si chiude. Vengono tenuti solo gli <strong>ultimi 30 backup</strong>; i più vecchi vengono eliminati automaticamente.</li>
+</ol>
+<p class="warn">Se il backup non riesce (es. disco pieno o cartella non scrivibile), la chiusura viene <strong>bloccata</strong> e viene mostrato un messaggio di errore. Risolvi il problema e riprova a chiudere.</p>
+
+<h2>12. Ripristinare un backup</h2>
+<p>Clicca <strong>Ripristino</strong>. Si apre una finestra con l’elenco dei backup disponibili (nella cartella <strong>backups/</strong>).</p>
+<ul>
+<li><strong>Verifica integrità:</strong> seleziona un backup e clicca “Verifica integrità” per controllare che il file non sia danneggiato.</li>
+<li><strong>Ripristina selezionato:</strong> prima di sostituire il database corrente, l’app salva una copia del DB attuale in <strong>data/safety/</strong>. Poi sostituisce <code>data/app.db</code> con il backup scelto. Al termine l’applicazione si chiude: riavviala per usare i dati ripristinati.</li>
+<li><strong>Ripristina da file Excel (.xlsx)</strong> (disaster recovery): ricostruisci i dati del database da un file Excel precedentemente esportato dall'app. Seleziona il file .xlsx; l'app verifica le colonne e crea un backup di emergenza; il mezzo (sigla/targa) viene ricavato dal nome del file e creato se non esiste; in caso di duplicati puoi sovrascrivere o saltare tutti; al termine riepilogo e chiusura app. Riavvia l'app.</li>
+</ul>
+
+<h2>13. “Applicazione già in uso”</h2>
+<p>L’app impedisce di aprirla due volte sullo stesso computer (o sulla stessa cartella dati). Se qualcuno sta già usando CVS VIAGGI, all’avvio vedrai un messaggio che indica <strong>chi</strong> sta usando l’app (utente, PC, ora). Chiudi l’altra istanza oppure attendi che venga chiusa, poi riprova.</p>
+
+<h2>14. Dove sono salvati i dati</h2>
+<p>Tutti i dati restano nella <strong>cartella dell’applicazione</strong> (stessa cartella dell’eseguibile o del progetto):</p>
+<ul>
+<li><strong>data/app.db</strong> – database con mezzi e viaggi;</li>
+<li><strong>data/app.lock</strong> – file di blocco (evita doppie aperture);</li>
+<li><strong>data/safety/</strong> – copie del database create prima di un ripristino;</li>
+<li><strong>backups/</strong> – backup automatici in chiusura (ultimi 30).</li>
+</ul>
+<p>Se usi l’app da chiavetta o la sposti su un altro PC, porta l’intera cartella (con <code>data/</code> e <code>backups/</code>) per avere sempre i dati con te. La cartella deve essere <strong>scrivibile</strong>.</p>
+
+<h2>15. Cosa ricorda l’app</h2>
+<p>L’applicazione salva automaticamente:</p>
+<ul>
+<li>l’<strong>ultimo mezzo</strong> selezionato;</li>
+<li>le <strong>dimensioni e la posizione</strong> della finestra;</li>
+<li>le <strong>larghezze e l’ordine</strong> delle colonne della tabella.</li>
+</ul>
+<p>Al riavvio queste impostazioni vengono ripristinate.</p>
+
+<hr style="margin-top: 28px; border: none; border-top: 1px solid #E5E5EA;">
+<p style="font-size: 10pt; color: #8E8E93;">CVS Villadossola – Manuale d’uso CVS VIAGGI</p>
+
+</body>
+</html>

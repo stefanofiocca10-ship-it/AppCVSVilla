@@ -1,0 +1,27 @@
+---
+description: Mantenere il manuale d'uso (assets/manuale_uso.html) allineato alle modifiche dell'app
+alwaysApply: true
+---
+
+# Manuale d'uso sempre allineato all'app
+
+Il **manuale d'uso** per l'utente finale è **`assets/manuale_uso.html`**. È accessibile dall'app tramite il pulsante **"Manuale"** nell'header.
+
+## Regola
+
+**Ogni volta che modifichi funzionalità, interfaccia o flussi utente dell'applicazione CVS VIAGGI**, aggiorna anche **`assets/manuale_uso.html`** in modo che il manuale rifletta il comportamento attuale.
+
+## Cosa aggiornare nel manuale
+
+- **Nuovi pulsanti, menu, campi** → descriverli nella sezione appropriata (es. "Schermata principale", "Gestione viaggi").
+- **Comportamento diverso** (es. pulsanti visibili solo in certi casi, nuove validazioni) → aggiornare la descrizione del flusso e delle schermate.
+- **Nuove funzioni** (es. export, ripristino, backup) → aggiungere o aggiornare la sezione corrispondente.
+- **Rimozione o rinomina** di elementi UI → rimuovere o correggere i riferimenti nel manuale.
+
+## Riferimento
+
+La struttura del manuale segue le sezioni: Avvio, Schermata principale, Gestione mezzi, Inserire/Modificare/Eliminare viaggio, Validazione, Recupera KM, Export Excel, Chiusura e backup, Ripristino, Lock, Dove sono i dati, Cosa ricorda l'app. Mantieni lo stesso stile HTML e tono da guida utente (non tecnico).
+
+## Documentazione tecnica
+
+Per la documentazione tecnica (architettura, file, build) usa **`DOCUMENTAZIONE.md`**. Per il manuale utente usa solo **`assets/manuale_uso.html`**.
